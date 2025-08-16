@@ -1,0 +1,51 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 30px;
+    background-color: #fff;
+}
+
+.header {
+    background-color: #1E90FF;
+    color: white;
+    text-align: center;
+    padding: 2px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.sub-header {
+    background-color: #1E90FF;
+	color: white;
+    text-align: center;
+    padding: 2px;
+    font-weight: bold;
+    font-size: 12px;
+    margin-top: 2px;
+}
+
+.content-box {
+    border: 2px solid blue;
+    padding: 20px;
+    margin-top: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.info-section {
+    line-height: 1.8;
+}
+
+.photo img {
+	
+    width: 90px;
+    height: auto;
+    border: 1px solid #000;
+}
+
+.cert-text {
+    margin-top: 20px;
+    font-size: 15px;
+    line-height: 1.6;
+}
